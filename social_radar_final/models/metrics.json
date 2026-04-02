@@ -1,0 +1,38 @@
+{
+  "cv_r2": 0.852758,
+  "rows": 480,
+  "districts": [
+    "Алатауский",
+    "Алмалинский",
+    "Ауэзовский",
+    "Бостандыкский",
+    "Жетысуский",
+    "Медеуский",
+    "Наурызбайский",
+    "Турксибский"
+  ],
+  "month_range": [
+    "2020-01",
+    "2024-12"
+  ],
+  "features": [
+    "unemployment_rate",
+    "unemployment_rate_lag1",
+    "unemployment_rate_lag2",
+    "unemployment_rate_roll3",
+    "social_appeals_total",
+    "social_appeals_total_lag1",
+    "social_appeals_total_roll3",
+    "police_calls_total",
+    "police_calls_total_lag1",
+    "police_calls_total_roll3",
+    "below_subsistence_pct",
+    "overdue_credit_rate",
+    "sin_month",
+    "cos_month"
+  ],
+  "target": "risk_score",
+  "generated_at_utc": "2026-04-01T15:47:15.822604+00:00",
+  "model_type": "SocialRadar bundle (LinearRegression risk_model + scaler + anomaly_model)",
+  "note": "risk_score is an explainable composite risk index (0-100), not a crime prediction. High R2 here measures approximation of this index formula on our aggregated dataset; it is not a guarantee of real-world forecasting quality."
+}

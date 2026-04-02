@@ -1,0 +1,36 @@
+{
+  "dataset_rows": 480,
+  "districts": [
+    "Алатауский",
+    "Алмалинский",
+    "Ауэзовский",
+    "Бостандыкский",
+    "Жетысуский",
+    "Медеуский",
+    "Наурызбайский",
+    "Турксибский"
+  ],
+  "month_range": [
+    "2020-01",
+    "2024-12"
+  ],
+  "privacy": "No PII. Aggregated district-month values only.",
+  "method": "Official city-level baseline (optional) + transparent proxy allocation to districts.",
+  "source_coverage": {
+    "unemployment_rate": 60,
+    "social_appeals_total": 0,
+    "police_calls_total": 25,
+    "police_domestic_violence": 0,
+    "below_subsistence_pct": 57,
+    "overdue_credit_rate": 0,
+    "income_per_capita_kzt": 60,
+    "real_money_income_index": 60,
+    "hh_cash_food_expenditure_kzt": 60
+  },
+  "proxy_share_pct": 40.4,
+  "district_level_official_cells": 96,
+  "district_level_official_cells_by_metric": {
+    "unemployment_rate": 96
+  },
+  "format_version": "socialradar_v2_dataset"
+}

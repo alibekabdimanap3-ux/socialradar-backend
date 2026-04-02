@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: socialradar-backend
+    runtime: python
+    rootDir: social_radar_final
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT --proxy-headers
+    envVars:
+      - key: SR_ALLOW_SYNTHETIC
+        value: "false"
+      - key: SR_TRAIN_ON_STARTUP
+        value: "false"
+      - key: ALLOWED_ORIGINS
+        value: "*"
+      - key: PYTHON_VERSION
+        value: "3.11.11"
